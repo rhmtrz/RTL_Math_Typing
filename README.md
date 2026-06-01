@@ -2,8 +2,8 @@
 
 > RTL-aware editor for typing **Persian / English text mixed with math equations**, built on [Svelte](https://svelte.dev) + [MathLive](https://github.com/arnog/mathlive).
 
-[![CI](https://github.com/__OWNER__/rtl-math-input/actions/workflows/ci.yml/badge.svg)](https://github.com/__OWNER__/rtl-math-input/actions/workflows/ci.yml)
-[![Deploy](https://github.com/__OWNER__/rtl-math-input/actions/workflows/deploy.yml/badge.svg)](https://github.com/__OWNER__/rtl-math-input/actions/workflows/deploy.yml)
+[![CI](https://github.com/rhmtrz/RTL_Math_Typing/actions/workflows/ci.yml/badge.svg)](https://github.com/rhmtrz/RTL_Math_Typing/actions/workflows/ci.yml)
+[![Deploy](https://github.com/rhmtrz/RTL_Math_Typing/actions/workflows/deploy.yml/badge.svg)](https://github.com/rhmtrz/RTL_Math_Typing/actions/workflows/deploy.yml)
 
 Typing math inside right-to-left (RTL) text is awkward in most editors: the
 equation either breaks the text direction or the cursor jumps around. This
@@ -11,7 +11,7 @@ project solves it by letting **prose flow RTL** while each equation lives in its
 own **inline left-to-right "island"** — which is exactly how a Persian or Arabic
 math question is written on paper.
 
-🔗 **Live demo:** https://__OWNER__.github.io/rtl-math-input/
+🔗 **Live demo:** https://rhmtrz.github.io/RTL_Math_Typing/
 
 ![Screenshot of the RTL math editor](docs/screenshot.png)
 
@@ -82,7 +82,7 @@ GitHub Actions ([`ci.yml`](.github/workflows/ci.yml)) runs on every push and PR:
   serialized output.
 
 The demo auto-deploys to GitHub Pages via [`deploy.yml`](.github/workflows/deploy.yml)
-on every push to `main`.
+on every push to `master`.
 
 ## Integrating into your own platform
 
